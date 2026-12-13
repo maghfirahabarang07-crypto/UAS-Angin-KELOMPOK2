@@ -221,3 +221,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Dataset mentah dan arsip besar
+*.csv
+*.zip
+data/
+lhb/
