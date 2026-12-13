@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Jika Anda menggunakan repositori atau kode proyek ini, mohon sitasikan sesuai metadata berikut."
+title: "Verifikasi Estimasi Energi Turbin Angin Berbasis ERA5 terhadap SCADA Terbuka dan Koreksi Bias (Proyek B)"
+type: software
+authors:
+  - family-names: "Abarang"
+    given-names: "Maghfirah"
+  - family-names: "Arsyah"
+    given-names: "Moh. Al Ghfirli"
+  - family-names: "Tahir"
+    given-names: "Rafi Dyandra S."
+  - family-names: "Burhanudin"
+    given-names: "Aulia Maarifa"
+repository-code: "https://github.com/maghfirahabarang07-crypto/UAS-Angin-KELOMPOK2"
+license: MIT
